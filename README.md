@@ -2,7 +2,7 @@
 
 **Software Engineer | Full-Stack & Backend Development**
 
-Based in India · [Portfolio](https://priyanshumaithani-dev.github.io/my-portfolio/) · [LinkedIn](https://www.linkedin.com/in/priyanshu-maithani/) · [Email](mailto:priyanshumaithani02@gmail.com)
+Based in India · [Portfolio](https://priyanshu-maithani.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/priyanshu-maithani/) · [Email](mailto:priyanshumaithani02@gmail.com)
 
 ## About me
 
@@ -31,10 +31,10 @@ My learning focus is building production-style backends, understanding distribut
 
 My personal developer portfolio, built with React and TypeScript, presenting my skills, experience, projects, and contact information.
 
-[View portfolio](https://priyanshumaithani-dev.github.io/my-portfolio/) · [Explore source](https://github.com/priyanshumaithani-dev/my-portfolio)
+[View portfolio](https://priyanshu-maithani.pages.dev/) · [Explore source](https://github.com/priyanshumaithani-dev/my-portfolio)
 
 ## Connect with me
 
 - [LinkedIn](https://www.linkedin.com/in/priyanshu-maithani/)
-- [Portfolio](https://priyanshumaithani-dev.github.io/my-portfolio/)
+- [Portfolio](https://priyanshu-maithani.pages.dev/)
 - [priyanshumaithani02@gmail.com](mailto:priyanshumaithani02@gmail.com)
